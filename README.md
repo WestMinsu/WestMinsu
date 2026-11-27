@@ -7,6 +7,16 @@
 
 ## Projects
 
+### [Deft Blade](https://github.com/WestMinsu/DeftBlade)
+
+A third-person single-player action game with aerial combat, weapon switching, and timing-based parries.
+
+- Reused a C++ combat component for player and enemy attacks. Built data-driven combo branches, a one-slot input buffer, and mid-combo weapon switching.
+- Sampled montage poses between frames and used sphere sweeps along the blade path to detect hits during short attack windows.
+- Coordinated enemy spacing and attack timing, and implemented boss attack selection and checkpoint retries.
+
+**Tech:** Unreal Engine 5, C++
+
 ### Arsenal
 
 An Unreal Engine 5 multiplayer FPS with a loadout system where the value of a defeated player's equipment becomes the opposing team's score.
